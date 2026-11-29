@@ -23,3 +23,9 @@ The three files translated from `Lib/textwrap.py` (`src/textwrap_dedent.mjs`, `s
 
 Summary of the changes: each function is translated from Python to JavaScript, its values carried by the mapping in
 `VALUES.md`.
+
+## The rest of this repository
+
+Everything outside `src/` (the tools, the cases, `VALUES.md` and these documents) is make.fun's own work, under the
+MIT License in `LICENSE`. The files under `src/` are the translations described above and keep CPython's licence and
+notices.
