@@ -1,0 +1,19 @@
+{
+  "unit": "shlex_join",
+  "function": "join",
+  "module": "shlex",
+  "source": "Lib/shlex.py",
+  "signature": "join(split_command)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): join of Lib/shlex.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"seq","v":[{"t":"str","v":"9aXXc-X_"},{"t":"str","v":"1.++<"}]}],"outcome":{"ok":{"t":"str","v":"9aXXc-X_ '1.++<'"}}},
+    {"id":"example-2","args":[{"t":"seq","v":[{"t":"str","v":"ZZ%_a"}]}],"outcome":{"ok":{"t":"str","v":"ZZ%_a"}}},
+    {"id":"example-3","args":[{"t":"seq","v":[{"t":"str","v":",/:ZX+"},{"t":"str","v":"@,9%-"},{"t":"str","v":"%ca"}]}],"outcome":{"ok":{"t":"str","v":",/:ZX+ @,9%- %ca"}}},
+    {"id":"example-4","args":[{"t":"seq","v":[{"t":"str","v":""},{"t":"str","v":"||<9#%-"},{"t":"str","v":":!%"},{"t":"str","v":"%b0_}c"},{"t":"str","v":"!,(?=+"}]}],"outcome":{"ok":{"t":"str","v":"'' '||<9#%-' ':!%' '%b0_}c' '!,(?=+'"}}}
+  ]
+}

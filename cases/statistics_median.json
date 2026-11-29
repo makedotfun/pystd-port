@@ -1,0 +1,19 @@
+{
+  "unit": "statistics_median",
+  "function": "median",
+  "module": "statistics",
+  "source": "Lib/statistics.py",
+  "signature": "median(data)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): median of Lib/statistics.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"seq","v":[{"t":"num","v":"4041800000000000"},{"t":"num","v":"403b000000000000"},{"t":"num","v":"4031000000000000"},{"t":"num","v":"c047800000000000"},{"t":"num","v":"c022000000000000"},{"t":"num","v":"c036000000000000"},{"t":"num","v":"bff0000000000000"},{"t":"num","v":"c026000000000000"},{"t":"num","v":"403c000000000000"},{"t":"num","v":"4045000000000000"},{"t":"num","v":"4036000000000000"},{"t":"num","v":"403f000000000000"},{"t":"num","v":"4046800000000000"},{"t":"num","v":"0000000000000000"},{"t":"num","v":"4037000000000000"}]}],"outcome":{"ok":{"t":"num","v":"4036000000000000"}}},
+    {"id":"example-2","args":[{"t":"seq","v":[{"t":"num","v":"4076e051eb851eb8"},{"t":"num","v":"c0a33c3333333333"},{"t":"num","v":"c0be19cccccccccd"}]}],"outcome":{"ok":{"t":"num","v":"c0a33c3333333333"}}},
+    {"id":"example-3","args":[{"t":"seq","v":[{"t":"num","v":"40c7e21d52594455"},{"t":"num","v":"c084400000000000"},{"t":"num","v":"4088500000000000"},{"t":"num","v":"c0c86f812f950c7f"},{"t":"num","v":"4073e00000000000"},{"t":"num","v":"40d01f1000000000"},{"t":"num","v":"8000000000000000"},{"t":"num","v":"c068a00000000000"}]}],"outcome":{"ok":{"t":"num","v":"4063e00000000000"}}},
+    {"id":"example-4","args":[{"t":"seq","v":[{"t":"num","v":"c0ab3dcccccccccd"},{"t":"num","v":"3f91a9450eee72cd"}]}],"outcome":{"ok":{"t":"num","v":"c09b3dc3f82a4556"}}}
+  ]
+}

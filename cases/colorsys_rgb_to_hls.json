@@ -1,0 +1,19 @@
+{
+  "unit": "colorsys_rgb_to_hls",
+  "function": "rgb_to_hls",
+  "module": "colorsys",
+  "source": "Lib/colorsys.py",
+  "signature": "rgb_to_hls(r, g, b)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): rgb_to_hls of Lib/colorsys.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"num","v":"3fe6969696969697"},{"t":"num","v":"3fe5353535353535"},{"t":"num","v":"3fe5353535353535"}],"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"0000000000000000"},{"t":"num","v":"3fe5e5e5e5e5e5e6"},{"t":"num","v":"3fb17d9d6a88bed8"}]}}},
+    {"id":"example-2","args":[{"t":"num","v":"3fc2121212121212"},{"t":"num","v":"3fed577498f34e68"},{"t":"num","v":"3fea2f3351ce68f1"}],"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"3fdea4b2fefe9075"},{"t":"num","v":"3fe0edfc8ebbe976"},{"t":"num","v":"3fea5af34bd6c8a2"}]}}},
+    {"id":"example-3","args":[{"t":"num","v":"3fd3131313131313"},{"t":"num","v":"3fcc1be434647138"},{"t":"num","v":"3fee9e9e9e9e9e9f"}],"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"3fe5e697b3ebf9c7"},{"t":"num","v":"3fe2d2cbd5dbdd76"},{"t":"num","v":"3feca5cc23cba583"}]}}},
+    {"id":"example-4","args":[{"t":"num","v":"3fa18f3f5da14690"},{"t":"num","v":"3fdb4693204fddfc"},{"t":"num","v":"3fa18f3f5da14690"}],"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"3fd5555555555555"},{"t":"num","v":"3fcd787b0c0406ce"},{"t":"num","v":"3feb3bbc1e2997ac"}]}}}
+  ]
+}

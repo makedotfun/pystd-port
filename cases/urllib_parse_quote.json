@@ -1,0 +1,19 @@
+{
+  "unit": "urllib_parse_quote",
+  "function": "quote",
+  "module": "urllib.parse",
+  "source": "Lib/urllib/parse.py",
+  "signature": "quote(string, safe = '/', encoding = null, errors = null)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): quote of Lib/urllib/parse.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"}]%$%("}],"outcome":{"ok":{"t":"str","v":"%7D%5D%25%24%25%28"}}},
+    {"id":"example-2","args":[{"t":"str","v":"9😀+"}],"kwargs":{"encoding":{"t":"str","v":"ascii"}},"outcome":{"raise":"UnicodeEncodeError"}},
+    {"id":"example-3","args":[{"t":"str","v":"\u0000^%\n<)\"("}],"kwargs":{"safe":{"t":"str","v":"é/"},"encoding":{"t":"str","v":"ascii"},"errors":{"t":"str","v":"ignore"}},"outcome":{"ok":{"t":"str","v":"%00%7F%5E%25%0A%3C%29%22%28"}}},
+    {"id":"example-4","args":[{"t":"str","v":"~^\\ |/ÿ`-@>+"}],"outcome":{"ok":{"t":"str","v":"~%5E%5C%C2%A0%7C/%C3%BF%60-%40%3E%2B"}}}
+  ]
+}

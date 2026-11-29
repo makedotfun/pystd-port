@@ -1,0 +1,22 @@
+{
+  "unit": "textwrap_wrap",
+  "function": "wrap",
+  "module": "textwrap",
+  "source": "Lib/textwrap.py",
+  "signature": "wrap(text, width = 70, kwargs = {})",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): wrap of Lib/textwrap.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// Copyright (C) 1999-2001 Gregory P. Ward.",
+    "// Copyright (C) 2002 Python Software Foundation.",
+    "// Written by Greg Ward <gward@python.net>",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"αβγ \tx 42 lazy 42\r\nlong-hyphenated-compound-word-here lazy Mr.  long-hyphenated-compound-word-here naïve\fa \tco-op  e-mail\r\ncafé-bar\u000bfox café-bar\tgoof-ball"}],"kwargs":{"replace_whitespace":{"t":"bool","v":true}},"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"αβγ     x 42 lazy 42  long-hyphenated-compound-word-here lazy Mr."},{"t":"str","v":"long-hyphenated-compound-word-here naïve a         co-op  e-mail"},{"t":"str","v":"café-bar fox café-bar   goof-ball"}]}}},
+    {"id":"example-2","args":[{"t":"str","v":"-- \tself-evident self-evident x--y  Mr.\n\nbrown\r\n42 x  42\ta-b-c\u000bDone!\f2026-11-24 etc., x\tx y etc.,"},{"t":"num","v":"4059000000000000"}],"kwargs":{"initial_indent":{"t":"str","v":"> "},"subsequent_indent":{"t":"str","v":"* "},"replace_whitespace":{"t":"bool","v":true},"break_on_hyphens":{"t":"bool","v":false}},"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"> --      self-evident self-evident x--y  Mr.  brown  42 x  42        a-b-c Done! 2026-11-24 etc., x"},{"t":"str","v":"* x y etc.,"}]}}},
+    {"id":"example-3","args":[{"t":"str","v":"self-evident\fbrown \tU.S.\fx\tfox"},{"t":"num","v":"4035000000000000"}],"kwargs":{"max_lines":{"t":"num","v":"4008000000000000"}},"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"self-evident brown"},{"t":"str","v":"U.S. x  fox"}]}}},
+    {"id":"example-4","args":[{"t":"str","v":" well-known\u000b---\tbrown it.'"}],"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":" well-known --- brown it.'"}]}}}
+  ]
+}

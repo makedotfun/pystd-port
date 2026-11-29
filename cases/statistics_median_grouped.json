@@ -1,0 +1,19 @@
+{
+  "unit": "statistics_median_grouped",
+  "function": "median_grouped",
+  "module": "statistics",
+  "source": "Lib/statistics.py",
+  "signature": "median_grouped(data, interval = 1.0)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): median_grouped of Lib/statistics.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"seq","v":[{"t":"num","v":"4020000000000000"},{"t":"num","v":"4020000000000000"},{"t":"num","v":"4020000000000000"},{"t":"num","v":"4022000000000000"},{"t":"num","v":"4022000000000000"},{"t":"num","v":"4022000000000000"},{"t":"num","v":"4022000000000000"},{"t":"num","v":"4022000000000000"},{"t":"num","v":"4024000000000000"},{"t":"num","v":"4024000000000000"},{"t":"num","v":"4024000000000000"},{"t":"num","v":"4026000000000000"},{"t":"num","v":"4026000000000000"},{"t":"num","v":"4026000000000000"},{"t":"num","v":"4026000000000000"}]}],"outcome":{"ok":{"t":"num","v":"4022cccccccccccd"}}},
+    {"id":"example-2","args":[{"t":"seq","v":[{"t":"num","v":"4060400000000000"},{"t":"num","v":"4062c00000000000"},{"t":"num","v":"4060400000000000"},{"t":"num","v":"4062c00000000000"},{"t":"num","v":"4060400000000000"}]}],"kwargs":{"interval":{"t":"num","v":"4024000000000000"}},"outcome":{"ok":{"t":"num","v":"4060aaaaaaaaaaab"}}},
+    {"id":"example-3","args":[{"t":"seq","v":[{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"},{"t":"num","v":"c060400000000000"}]},{"t":"num","v":"4024000000000000"}],"outcome":{"ok":{"t":"num","v":"c060400000000000"}}},
+    {"id":"example-4","args":[{"t":"seq","v":[{"t":"num","v":"c049800000000000"},{"t":"num","v":"c046800000000000"},{"t":"num","v":"c04e000000000000"},{"t":"num","v":"c04b000000000000"},{"t":"num","v":"c049800000000000"},{"t":"num","v":"c048000000000000"}]},{"t":"num","v":"4008000000000000"}],"outcome":{"ok":{"t":"num","v":"c049800000000000"}}}
+  ]
+}

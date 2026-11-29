@@ -1,0 +1,19 @@
+{
+  "unit": "difflib_get_close_matches",
+  "function": "get_close_matches",
+  "module": "difflib",
+  "source": "Lib/difflib.py",
+  "signature": "get_close_matches(word, possibilities, n = 3, cutoff = 0.6)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): get_close_matches of Lib/difflib.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"bbaccbcac"},{"t":"seq","v":[{"t":"str","v":"bbacccbcac"},{"t":"str","v":"cacac"},{"t":"str","v":"cbbaccbcacc"},{"t":"str","v":"bbaccbcaa"},{"t":"str","v":"bbaccac"},{"t":"str","v":"bbaccbccac"},{"t":"str","v":"bbcccbcac"}]},{"t":"num","v":"4008000000000000"},{"t":"num","v":"3fd5e356fd0c29ec"}],"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"bbacccbcac"},{"t":"str","v":"bbaccbccac"},{"t":"str","v":"cbbaccbcacc"}]}}},
+    {"id":"example-2","args":[{"t":"str","v":"ézyéèxéyz"},{"t":"seq","v":[]},{"t":"num","v":"4000000000000000"},{"t":"num","v":"3fc19ef7f3f37018"}],"outcome":{"ok":{"t":"seq","v":[]}}},
+    {"id":"example-3","args":[{"t":"str","v":"b"},{"t":"seq","v":[{"t":"str","v":"b"},{"t":"str","v":"aaabbba"}]}],"kwargs":{"n":{"t":"num","v":"4010000000000000"},"cutoff":{"t":"num","v":"3fe0000000000000"}},"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"b"}]}}},
+    {"id":"example-4","args":[{"t":"str","v":"ur"},{"t":"seq","v":[{"t":"str","v":"ur"},{"t":"str","v":"usar"},{"t":"str","v":"arostaeuu"},{"t":"str","v":"ritr"},{"t":"str","v":"r"},{"t":"str","v":"urs"}]}],"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"ur"},{"t":"str","v":"urs"},{"t":"str","v":"usar"}]}}}
+  ]
+}

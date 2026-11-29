@@ -1,0 +1,19 @@
+{
+  "unit": "urllib_parse_qsl",
+  "function": "parse_qsl",
+  "module": "urllib.parse",
+  "source": "Lib/urllib/parse.py",
+  "signature": "parse_qsl(qs, keep_blank_values = false, strict_parsing = false, encoding = 'utf-8', errors = 'replace', max_num_fields = null, separator = '&')",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): parse_qsl of Lib/urllib/parse.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"%é!= *中x%c3%a9&0%ED%A0%80%ED%A0%80%20*=%FF"}],"kwargs":{"keep_blank_values":{"t":"bool","v":true},"strict_parsing":{"t":"bool","v":true},"encoding":{"t":"str","v":"utf-8"},"errors":{"t":"str","v":"ignore"}},"outcome":{"ok":{"t":"seq","v":[{"t":"seq","v":[{"t":"str","v":"%é!"},{"t":"str","v":" *中xé"}]},{"t":"seq","v":[{"t":"str","v":"0 *"},{"t":"str","v":""}]}]}}},
+    {"id":"example-2","args":[{"t":"str","v":"%26??%%41=%80"}],"kwargs":{"keep_blank_values":{"t":"bool","v":true}},"outcome":{"ok":{"t":"seq","v":[{"t":"seq","v":[{"t":"str","v":"&??%A"},{"t":"str","v":"�"}]}]}}},
+    {"id":"example-3","args":[{"t":"str","v":"%2B'&&b=%e9&,%e9%3D=x"}],"outcome":{"ok":{"t":"seq","v":[{"t":"seq","v":[{"t":"str","v":"b"},{"t":"str","v":"�"}]},{"t":"seq","v":[{"t":"str","v":",�="},{"t":"str","v":"x"}]}]}}},
+    {"id":"example-4","args":[{"t":"str","v":"$xa0=&+%e9%20$é=%zz&%G1%FF=-😀/%61&1+=&%C3%E4%B8%AD-=, ,"}],"kwargs":{"keep_blank_values":{"t":"bool","v":true},"encoding":{"t":"str","v":"ascii"}},"outcome":{"ok":{"t":"seq","v":[{"t":"seq","v":[{"t":"str","v":"$xa0"},{"t":"str","v":""}]},{"t":"seq","v":[{"t":"str","v":" � $é"},{"t":"str","v":"%zz"}]},{"t":"seq","v":[{"t":"str","v":"%G1�"},{"t":"str","v":"-😀/a"}]},{"t":"seq","v":[{"t":"str","v":"1 "},{"t":"str","v":""}]},{"t":"seq","v":[{"t":"str","v":"����-"},{"t":"str","v":", ,"}]}]}}}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "unit": "statistics_quantiles",
+  "function": "quantiles",
+  "module": "statistics",
+  "source": "Lib/statistics.py",
+  "signature": "quantiles(data, kwargs = {})",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): quantiles of Lib/statistics.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"seq","v":[{"t":"num","v":"c08e100000000000"},{"t":"num","v":"c07ee00000000000"}]}],"kwargs":{"n":{"t":"num","v":"4014000000000000"}},"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"c091f4cccccccccd"},{"t":"num","v":"c08b233333333333"},{"t":"num","v":"c0825ccccccccccd"},{"t":"num","v":"c0732ccccccccccd"}]}}},
+    {"id":"example-2","args":[{"t":"seq","v":[{"t":"num","v":"4064200000000000"},{"t":"num","v":"c08c280000000000"},{"t":"num","v":"c08d000000000000"},{"t":"num","v":"4065c00000000000"},{"t":"num","v":"408cd00000000000"},{"t":"num","v":"c08e680000000000"},{"t":"num","v":"c06a000000000000"},{"t":"num","v":"407e500000000000"},{"t":"num","v":"4070100000000000"},{"t":"num","v":"c074100000000000"},{"t":"num","v":"4086b00000000000"}]}],"kwargs":{"n":{"t":"num","v":"4026000000000000"}},"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"c08e4745d1745d17"},{"t":"num","v":"c08cd8ba2e8ba2e9"},{"t":"num","v":"c087368ba2e8ba2f"},{"t":"num","v":"c0717e8ba2e8ba2f"},{"t":"num","v":"c04422e8ba2e8ba3"},{"t":"num","v":"406502e8ba2e8ba3"},{"t":"num","v":"406c5a2e8ba2e8ba"},{"t":"num","v":"407a6d1745d1745d"},{"t":"num","v":"408551745d1745d1"},{"t":"num","v":"408c41745d1745d1"}]}}},
+    {"id":"example-3","args":[{"t":"seq","v":[{"t":"num","v":"40717c0000000000"},{"t":"num","v":"c0b0553333333333"},{"t":"num","v":"407c433333333333"}]}],"kwargs":{"n":{"t":"num","v":"4000000000000000"},"method":{"t":"str","v":"inclusive"}},"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"40717c0000000000"}]}}},
+    {"id":"example-4","args":[{"t":"seq","v":[{"t":"num","v":"4087180000000000"},{"t":"num","v":"c081680000000000"},{"t":"num","v":"c08e100000000000"},{"t":"num","v":"4079c00000000000"},{"t":"num","v":"c063c00000000000"},{"t":"num","v":"403a000000000000"},{"t":"num","v":"403f000000000000"},{"t":"num","v":"c06ec00000000000"}]}],"kwargs":{"n":{"t":"num","v":"4024000000000000"}},"outcome":{"ok":{"t":"seq","v":[{"t":"num","v":"c08f540000000000"},{"t":"num","v":"c083f00000000000"},{"t":"num","v":"c07534cccccccccd"},{"t":"num","v":"c068266666666666"},{"t":"num","v":"c050800000000000"},{"t":"num","v":"403c000000000000"},{"t":"num","v":"406229999999999a"},{"t":"num","v":"407dd66666666666"},{"t":"num","v":"40881d999999999a"}]}}}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "unit": "posixpath_join",
+  "function": "join",
+  "module": "posixpath",
+  "source": "Lib/posixpath.py",
+  "signature": "join(a, ...p)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): join of Lib/posixpath.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"a\\b/"},{"t":"str","v":"./a"}],"outcome":{"ok":{"t":"str","v":"a\\b/./a"}}},
+    {"id":"example-2","args":[{"t":"str","v":"/é/./"},{"t":"str","v":""}],"outcome":{"ok":{"t":"str","v":"/é/./"}}},
+    {"id":"example-3","args":[{"t":"bytes","v":"c3a9"}],"outcome":{"ok":{"t":"bytes","v":"c3a9"}}},
+    {"id":"example-4","args":[{"t":"str","v":"b"},{"t":"str","v":"//usr/a"}],"outcome":{"ok":{"t":"str","v":"//usr/a"}}}
+  ]
+}

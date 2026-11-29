@@ -1,0 +1,19 @@
+{
+  "unit": "fnmatch_translate",
+  "function": "translate",
+  "module": "fnmatch",
+  "source": "Lib/fnmatch.py",
+  "signature": "translate(pat)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): translate of Lib/fnmatch.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"\nx1b[![&&x]$**"}],"outcome":{"ok":{"t":"str","v":"(?s:\\\nx1b[^[\\&\\&x]\\$.*)\\z"}}},
+    {"id":"example-2","args":[{"t":"str","v":"-/)~#a"}],"outcome":{"ok":{"t":"str","v":"(?s:\\-/\\)\\~\\#a)\\z"}}},
+    {"id":"example-3","args":[{"t":"str","v":"😀z"}],"outcome":{"ok":{"t":"str","v":"(?s:😀z)\\z"}}},
+    {"id":"example-4","args":[{"t":"str","v":"-_&[!]x-é[z-zc-9]?"}],"outcome":{"ok":{"t":"str","v":"(?s:\\-_\\&[^]x-é[z-z].)\\z"}}}
+  ]
+}

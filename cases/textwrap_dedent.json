@@ -1,0 +1,22 @@
+{
+  "unit": "textwrap_dedent",
+  "function": "dedent",
+  "module": "textwrap",
+  "source": "Lib/textwrap.py",
+  "signature": "dedent(text)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): dedent of Lib/textwrap.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// Copyright (C) 1999-2001 Gregory P. Ward.",
+    "// Copyright (C) 2002 Python Software Foundation.",
+    "// Written by Greg Ward <gward@python.net>",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"  return 1\n  é\n   x\n  \n   lead"}],"outcome":{"ok":{"t":"str","v":"return 1\né\n x\n\n lead"}}},
+    {"id":"example-2","args":[{"t":"str","v":"  \n # note\n é a\tb"}],"outcome":{"ok":{"t":"str","v":"\n# note\né a\tb"}}},
+    {"id":"example-3","args":[{"t":"str","v":"\t\tλx\n\t\t\t\t# note # note\n\t\tx\n　\n\t\t   inner\n\t\t  inner if y:"}],"outcome":{"ok":{"t":"str","v":"λx\n\t\t# note # note\nx\n\n   inner\n  inner if y:"}}},
+    {"id":"example-4","args":[{"t":"str","v":"    λx\n    alpha # note\n    # note\n \t \n     \talpha  lead"}],"outcome":{"ok":{"t":"str","v":"λx\nalpha # note\n# note\n\n \talpha  lead"}}}
+  ]
+}

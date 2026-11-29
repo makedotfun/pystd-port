@@ -1,0 +1,19 @@
+{
+  "unit": "posixpath_normpath",
+  "function": "normpath",
+  "module": "posixpath",
+  "source": "Lib/posixpath.py",
+  "signature": "normpath(path)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): normpath of Lib/posixpath.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"bytes","v":"2e2e2f5c2f2e612f7e2f2e61"}],"outcome":{"ok":{"t":"bytes","v":"2e2e2f5c2f2e612f7e2f2e61"}}},
+    {"id":"example-2","args":[{"t":"str","v":"a//.//a//foo//.//."}],"outcome":{"ok":{"t":"str","v":"a/a/foo"}}},
+    {"id":"example-3","args":[{"t":"str","v":"//a.//bar baz//b//..//.."}],"outcome":{"ok":{"t":"str","v":"//a."}}},
+    {"id":"example-4","args":[{"t":"str","v":"/bar baz"}],"outcome":{"ok":{"t":"str","v":"/bar baz"}}}
+  ]
+}

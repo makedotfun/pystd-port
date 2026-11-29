@@ -1,0 +1,19 @@
+{
+  "unit": "shlex_split",
+  "function": "split",
+  "module": "shlex",
+  "source": "Lib/shlex.py",
+  "signature": "split(s, comments = false, posix = true)",
+  "header": [
+    "// Ported to JavaScript from CPython 3.15.2 (tag v3.15.2): split of Lib/shlex.py.",
+    "// Copyright (c) 2001 Python Software Foundation; All Rights Reserved",
+    "// CPython's licence: LICENSE-PYTHON.txt. What this repository adapts: NOTICE.md.",
+    "// Changes: translated from Python to JavaScript, its values carried by the mapping in VALUES.md."
+  ],
+  "cases": [
+    {"id":"example-1","args":[{"t":"str","v":"| '\n\\\\\n' ā \"\tz \"\t\\\"\r9A 1.ā'p q'é"}],"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"|"},{"t":"str","v":"\n\\\\\n"},{"t":"str","v":"ā"},{"t":"str","v":"\tz "},{"t":"str","v":"\""},{"t":"str","v":"9A"},{"t":"str","v":"1.āp qé"}]}}},
+    {"id":"example-2","args":[{"t":"str","v":" \t\n&\n\"\" \t\n/az*A_ AÉcB*\r#"}],"kwargs":{"comments":{"t":"bool","v":true}},"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"&"},{"t":"str","v":""},{"t":"str","v":"/az*A_"},{"t":"str","v":"AÉcB*"}]}}},
+    {"id":"example-3","args":[{"t":"str","v":"ß**"},{"t":"bool","v":true},{"t":"bool","v":false}],"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"ß**"}]}}},
+    {"id":"example-4","args":[{"t":"str","v":"\"$\nz\n\\\\\"\r\"é#b\n\\\\\"\r-~@C"}],"outcome":{"ok":{"t":"seq","v":[{"t":"str","v":"$\nz\n\\"},{"t":"str","v":"é#b\n\\"},{"t":"str","v":"-~@C"}]}}}
+  ]
+}
